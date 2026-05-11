@@ -1,0 +1,34 @@
+body {
+  font-family: "Supermercado One", sans-serif;
+  background-color: #0c2a59;
+  color: #8caadb;
+}
+
+p {
+  font-family: "Supermercado One", sans-serif;
+}
+strong {
+  color: #e6efff;
+}
+
+button {
+  margin: 2px;
+  background-color:#7af4ff;
+  border-radius: 8px;
+  position: relative;
+  top: 30px;
+  left: 20px;
+}
+
+a {
+  color: #000000;
+}
+
+h1 {
+  font-family: "Supermercado One", sans-serif;
+}
+
+img {
+  position: relative;
+  right: 150px;
+}
